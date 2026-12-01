@@ -19,3 +19,4 @@
 | Maria Eduarda Oliveira de Souza | 01889250 | Documentador |
 | Gabrielle Sophia Felix Nunes de Souza | 01888389 | Testador |
 | Júlia Coimbra Ricca | 01881648 | Documentador |
+| Davi Pinheiro de Carvalho Pereira | 01890677 | Desenvolvedor |
